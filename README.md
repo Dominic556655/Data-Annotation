@@ -3,6 +3,7 @@
 Welcome! This repository contains a collection of my practical data annotation projects for computer vision and machine learning.
 
  📁 **Table of Contents**
+ 
 **PLEASE VIEW THE RAW FILE**
                
 
